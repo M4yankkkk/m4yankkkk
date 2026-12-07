@@ -6,7 +6,7 @@ I build software across distributed systems, AI infrastructure, and developer to
 
 ### Currently
 
-- Product Engineer Intern at [AgDeed](https://agdeed.com/), working on production product features.
+- Product Engineer Intern at [mecco](https://mecco.in/), working on production product features.
 - Web Developer at [IRIS, NITK](https://about.iris.nitk.ac.in/), contributing to an institute-wide platform.
 - Building [Memoir](https://memoir.systems/), an engineering knowledge graph with hybrid semantic and graph retrieval.
 
