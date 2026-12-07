@@ -14,12 +14,11 @@ I build software across distributed systems, AI infrastructure, and developer to
 
 | Project | What it's about |
 | --- | --- |
+| [Orion](https://github.com/palpatel224/Orion) | A network aware Go container orchestration project. |
 | [Sift](https://github.com/M4yankkkk/sift) | Local-first semantic, keyword, and OCR file search for Linux, built with Rust and Tauri. |
-| [Isle](https://github.com/M4yankkkk/isle) | An Android camera-island overlay with real-time AGSL shaders and on-device media controls. |
-| [Brainrank](https://github.com/M4yankkkk/brainrank) | Daily puzzle game with a shared TypeScript engine, server-side scoring, and a Next.js frontend. |
-| [Cube](https://github.com/M4yankkkk/cube) | A Go container orchestration project. |
-| [Coastal Erosion Monitor](https://github.com/M4yankkkk/Shoreline_Analysis_NITKBeach) | Satellite-image shoreline analysis with Python, computer vision, and regression. |
 | [Dewo](https://github.com/ksacheth/dewo) | Collaborative proof-based AI agent marketplace; [landing page](https://github.com/M4yankkkk/dewo-landing). |
+| [Isle](https://github.com/M4yankkkk/isle) | An Android camera-island overlay with real-time AGSL shaders and on-device media controls. |
+| [Coastal Erosion Monitor](https://github.com/M4yankkkk/Shoreline_Analysis_NITKBeach) | Satellite-image shoreline analysis with Python, computer vision, and regression. |
 
 ### Tools I work with
 
